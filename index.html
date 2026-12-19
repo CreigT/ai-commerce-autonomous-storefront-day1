@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Commerce Autonomous | Day 1 Storefront</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">AI Commerce</div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#agents">Agents</a>
+        <button id="loginBtn" class="btn-secondary">Login</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Fully Autonomous AI Commerce Store</h1>
+      <p>No human involvement required. AI agents research, create, price, sell, support, and optimize 24/7.</p>
+      <p class="subtitle">Simple. Effective. For the masses.</p>
+      <div class="cta">
+        <button id="startBtn" class="btn-primary">Start Free Trial</button>
+        <button id="premiumBtn" class="btn-outline">Unlock Premium ($29/mo)</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <h2>What Your AI Agents Do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Product Research</h3>
+        <p>Agents scan markets daily for high-demand digital products.</p>
+      </div>
+      <div class="card">
+        <h3>Pricing & Sales</h3>
+        <p>Dynamic pricing and automated marketing campaigns.</p>
+      </div>
+      <div class="card">
+        <h3>Customer Support</h3>
+        <p>24/7 AI support with refunds and loyalty handled autonomously.</p>
+      </div>
+      <div class="card">
+        <h3>Finance & Compliance</h3>
+        <p>Accounting, taxes, risk management — all logged and audited.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <h2>Reasonable Paywalls</h2>
+    <div class="pricing-cards">
+      <div class="price-card">
+        <h3>Free</h3>
+        <p class="price">$0</p>
+        <ul>
+          <li>View agent status</li>
+          <li>Limited product ideas</li>
+          <li>Basic dashboard</li>
+        </ul>
+        <button class="btn-secondary free-btn">Current Plan</button>
+      </div>
+      <div class="price-card featured">
+        <h3>Premium</h3>
+        <p class="price">$29<span>/mo</span></p>
+        <ul>
+          <li>Full agent control</li>
+          <li>Unlimited product generation</li>
+          <li>Revenue analytics</li>
+          <li>Priority support agents</li>
+        </ul>
+        <button id="upgradeBtn" class="btn-primary">Upgrade Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="agents" class="agents">
+    <h2>Executive Layer Active</h2>
+    <p>CEO Agent • Operations • Strategy • Governance • Ethics • Risk — all running autonomously.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Autonomous AI Commerce. Human owner: legal & emergency override only.</p>
+  </footer>
+
+  <!-- Paywall Modal -->
+  <div id="paywallModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Unlock Premium Access</h2>
+      <p>Add your Stripe keys in config.js to enable real payments.</p>
+      <p>For now, this is a demo. Click to simulate upgrade.</p>
+      <button id="simulatePay" class="btn-primary">Simulate Premium Unlock</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
